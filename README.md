@@ -26,6 +26,7 @@ Nothing makes me happier than seeing someone use something I built.
 | Project | What it is |
 | --- | --- |
 | [**Maktabook**](https://maktabook.app/) | A note-taking app designed for Islamic Studies. Used by 880+ people. |
+| [**Scratch**](https://github.com/ssafwann/scratch) | A floating sticky-note to-do list for your Mac with six color-coded tabs. Open source. |
 | [**Hudan**](https://github.com/ssafwann/hudan-app) | A SwiftUI iOS app that puts a daily hadith in a widget.  |
 
 ### Stack
